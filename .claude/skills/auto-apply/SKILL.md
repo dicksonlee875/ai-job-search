@@ -25,7 +25,7 @@ Tracker (Notion data source): `collection://43b68820-a999-81b3-b8d8-000b8708042c
 2. **Score** each with Prompt A. Add every posting to the tracker (Status "Found", or "Skipped" with the reason in Notes).
 3. For score 70+: **tailor** (Prompt B), **write** (Prompt C), **humanize** (Prompt D), then run the CLAUDE.md Verification Checklist. Save files to `/mnt/project-files/auto-apply/<YYYY-MM-DD>/<company>_<role>/` as `cv.docx`, `cv.pdf`, `cover_letter.docx`, `cover_letter.pdf`, `pack.json`, `checklist.md`. Base CV: `/mnt/project-files/cv/Dickson_CV_v9.docx` with `cv-standard-entries.md`, HK contact line (+852, relocation line).
 4. **Gate.** Auto-submit only if score 80+, all checklist items pass, no gaps, under the daily cap. Otherwise "Review queue".
-5. **Submit** (Prompt E) with Claude in Chrome on Dickson's computer. If no browser tools are available, set "Review queue" with Notes "browser not connected". Email applications: send via Gmail only to an address published on the firm's own careers page.
+5. **Submit** (Prompt E) with Claude in Chrome on Dickson's Mac: call select_browser with deviceId 917fdf2e-462d-4372-b64f-25d06b0e1340 ("Browser 1", approved by Dickson 19 Dec), then open a new tab. If no browser tools are available, set "Review queue" with Notes "browser not connected". Email applications: send via Gmail only to an address published on the firm's own careers page.
 6. **Report** in this thread: sent, shadow, queue (with each question), skipped count. Under 120 words.
 
 ## Prompts
